@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">NetSwitch</string>
+    <string name="tile_label">NetSwitch</string>
+    <string name="nav_apps">Apps</string>
+    <string name="nav_profiles">Profiles</string>
+    <string name="nav_monitor">Traffic Guard</string>
+    <string name="vpn_notification_channel_name">NetSwitch Router</string>
+    <string name="vpn_notification_channel_desc">Keeps per-app Wi-Fi and Mobile Data network routing active</string>
+    <string name="vpn_notification_title">NetSwitch Routing Active</string>
+    <string name="vpn_action_stop">Pause</string>
+    <string name="mode_auto">Auto</string>
+    <string name="mode_wifi_only">Wi-Fi</string>
+    <string name="mode_mobile_only">Mobile</string>
+    <string name="mode_blocked">Off</string>
+    <string name="search_apps_hint">Search installed apps...</string>
+    <string name="router_active">Shield Active</string>
+    <string name="router_inactive">Shield Paused</string>
+    <string name="start_shield">Activate</string>
+    <string name="stop_shield">Pause</string>
+    <string name="empty_apps_title">No matching apps</string>
+    <string name="empty_apps_subtitle">Try clearing your search or switching the network filter.</string>
+    <string name="empty_logs_title">No intercepted traffic yet</string>
+    <string name="empty_logs_subtitle">Activate the NetSwitch shield and set apps to Wi-Fi Only, Mobile Only, or Off to see real-time routing decisions.</string>
+</resources>

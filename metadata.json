@@ -1,0 +1,8 @@
+{
+  "name": "NetSwitch",
+  "description": "Effortlessly toggle between Wi-Fi and mobile data for individual apps directly from your home screen.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
